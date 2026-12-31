@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6f1d43">
+  <title>A New Year Question for You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="app-shell">
+    <section class="intro-card" id="intro">
+      <div class="sparkle">♥</div>
+      <p class="eyebrow">A New Year love letter, made only for you</p>
+      <h1>My love,<br><em>you made 2026 unforgettable.</em></h1>
+      <p class="intro-copy">To the person who turned my ordinary days into memories I never want to forget… Before 2027 begins, I want to give you a little piece of my heart.</p>
+      <p class="love-note">This journey is made only for you. Every answer will guide the next question, and at the end, I have one special question: <strong>will you go on a New Year date with me?</strong></p>
+      <p class="intro-copy closing-note">Whatever your answer, I’m grateful for you. You make my world softer, brighter, and more beautiful.<br><span>— Ally</span></p>
+      <button class="primary-button" id="start-button">Open my heart <span>→</span></button>
+      <p class="privacy-note">Your answers stay on this device until you choose to send the summary.</p>
+    </section>
+
+    <section class="question-card hidden" id="question-screen" aria-live="polite">
+      <div class="progress-row">
+        <span id="progress-label">Question 1</span>
+        <span id="progress-percent">0%</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div id="question-content"></div>
+    </section>
+
+    <section class="finish-card hidden" id="finish-screen">
+      <div class="sparkle">♥</div>
+      <p class="eyebrow">Your answers are ready</p>
+      <h2>Thank you for sharing<br><em>your heart.</em></h2>
+      <p class="finish-copy">Choose how to send the completed summary to Ally.</p>
+      <div class="summary-preview" id="summary-preview"></div>
+      <div class="send-actions">
+        <a class="primary-button send-button" id="email-link" href="#">Send by email</a>
+        <a class="primary-button send-button whatsapp" id="whatsapp-link" href="#" target="_blank" rel="noopener">Send by WhatsApp</a>
+      </div>
+      <button class="text-button" id="restart-button">Start over</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
